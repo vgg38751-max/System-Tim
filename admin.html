@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng Điều Khiển | Lõi Trạm Thời Gian</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+    <!-- Cảnh báo Nền Glowing đỏ -->
+    <div class="glow-overlay admin-glow"></div>
+
+    <div id="login-screen" class="glass-panel active">
+        <div class="panel-header">
+            <h2 style="color: var(--neon-red); text-shadow: 0 0 10px rgba(255, 50, 50, 0.6);">LIÊN KẾT ADMIN</h2>
+            <p>Nhập mật mã Lõi Chóp Lịch để truy cập hệ thống quản trị.</p>
+        </div>
+        <div class="input-group">
+            <input type="password" id="adminSecret" placeholder="Nhập Mật Mã Bí Mật ..." onkeydown="if(event.key === 'Enter') loginAdmin()">
+        </div>
+        <button class="cyber-btn admin-btn" onclick="loginAdmin()"><span>XÁC NHẬN</span></button>
+    </div>
+
+    <div id="admin-dashboard" class="glass-panel" style="display: none; max-width: 1100px; margin: 40px auto; position: relative;">
+        <div class="panel-header">
+            <h2>BẢNG ĐIỀU KHIỂN TRẠM THỜI GIAN</h2>
+            <p>Mùa màng thời gian đang tuân lệnh bạn.</p>
+        </div>
+        
+        <div class="stats-row">
+            <div class="stat-box">
+                <h3 id="totalCapsules">0</h3>
+                <p>Ký ức trong Trạm</p>
+            </div>
+            <div class="stat-box">
+                <h3 id="pendingCapsules">0</h3>
+                <p>Đang chờ gửi</p>
+            </div>
+            <div class="stat-box">
+                <h3 id="sentCapsules">0</h3>
+                <p>Đã gửi hoàn tất</p>
+            </div>
+        </div>
+
+        <div style="overflow-x: auto; margin-top: 20px;">
+            <table class="cyber-table">
+                <thead>
+                    <tr>
+                        <th>Hành khách</th>
+                        <th>Email Liên Hệ</th>
+                        <th>Ngày Mở Khóa</th>
+                        <th>Trạng thái</th>
+                        <th>Hành động (Test)</th>
+                    </tr>
+                </thead>
+                <tbody id="capsuleList">
+                    <!-- Data loaded via JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* Variables Ghi Đè Tone Màu Admin (Nguy hiểm/Quản trị) */
+:root {
+    --neon-red: #ff3333;
+    --neon-orange: #ffaa00;
+}
+
+.admin-body {
+    background-color: #030005; 
+}
+
+.admin-glow {
+    background: radial-gradient(circle at 50% 50%, transparent 20%, #150000 120%);
+}
+
+#login-screen {
+    max-width: 450px;
+    margin: 100px auto;
+    position: relative;
+    transform: none; /* Bỏ animation kính nổi để đặt giữa màn hính */
+}
+
+.admin-btn {
+    background: linear-gradient(45deg, transparent 5%, var(--neon-red) 5%);
+    box-shadow: 6px 0px 0px rgba(255, 50, 50, 0.8);
+    color: #fff;
+}
+
+.admin-btn:hover {
+    box-shadow: 6px 0px 0px var(--neon-orange);
+}
+
+.admin-btn::after {
+    background: linear-gradient(45deg, transparent 5%, #ff0000 5%);
+}
+
+/* Dashboard Stats */
+.stats-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    flex: 1;
+    background: rgba(255, 50, 50, 0.05);
+    border: 1px solid rgba(255, 50, 50, 0.3);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(255, 50, 50, 0.1) inset;
+}
+
+.stat-box h3 {
+    font-size: 3rem;
+    color: var(--neon-red);
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 10px rgba(255, 50, 50, 0.6);
+}
+
+.stat-box p {
+    color: var(--neon-orange);
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+/* Bảng Dữ Liệu */
+.cyber-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e0f0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.1rem;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 170, 0, 0.3);
+}
+
+.cyber-table th {
+    background: rgba(255, 170, 0, 0.1);
+    color: var(--neon-orange);
+    padding: 15px;
+    text-align: left;
+    font-family: 'Orbitron', sans-serif;
+    border-bottom: 2px solid var(--neon-orange);
+}
+
+.cyber-table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 170, 0, 0.2);
+}
+
+.cyber-table tr:hover {
+    background: rgba(255, 50, 50, 0.05);
+}
+
+/* Badge Trạng thái */
+.badge {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-shadow: none;
+    font-family: Arial, sans-serif;
+}
+
+.badge.pending {
+    background: var(--neon-orange);
+    color: #000;
+}
+
+.badge.sent {
+    background: #00ffaa;
+    color: #000;
+}
+
+/* Action button nhỏ */
+.action-btn {
+    background: transparent;
+    color: var(--neon-red);
+    border: 1px solid var(--neon-red);
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.action-btn:hover {
+    background: var(--neon-red);
+    color: #fff;
+    box-shadow: 0 0 10px var(--neon-red);
+}

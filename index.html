@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trạm Thời Gian | Time Station</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Three.js Background -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <div class="glow-overlay"></div>
+
+    <main class="app-container">
+        <!-- Header -->
+        <header class="cyber-header">
+            <h1 class="glitch-text" data-text="TRẠM THỜI GIAN">TRẠM THỜI GIAN</h1>
+            <nav class="cyber-nav">
+                <button class="nav-btn active" data-target="init-form">KHỞI TẠO</button>
+                <button class="nav-btn" data-target="capsule-form">TIME CAPSULE</button>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+        <div class="content-wrapper">
+            
+            <!-- Tab 1: Khởi Tạo Thông Tin -->
+            <section id="init-form" class="glass-panel active">
+                <div class="panel-header">
+                    <h2>ĐỊNH DANH HÀNH KHÁCH</h2>
+                    <p>Chào mừng đến với Trạm. Hệ thống sẽ tự động gửi giai điệu thời gian vào các ngày đặc biệt của bạn.</p>
+                </div>
+                <form id="passenger-form">
+                    <div class="input-group">
+                        <label for="fullName">HỌ VÀ TÊN *</label>
+                        <input type="text" id="fullName" placeholder="Nhập tên của bạn để lưu lại" required>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="dob">NGÀY SINH LƯỢNG TỬ *</label>
+                            <input type="date" id="dob" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="gender">GIỚI TÍNH</label>
+                            <select id="gender">
+                                <option value="male">Nam</option>
+                                <option value="female">Nữ</option>
+                                <option value="other">Thực thể khác</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">TỌA ĐỘ EMAIL *</label>
+                        <input type="email" id="email" placeholder="email@tươnglai.com" required>
+                    </div>
+                    <button type="submit" class="cyber-btn"><span>KẾT NỐI DỮ LIỆU</span></button>
+                </form>
+            </section>
+
+            <!-- Tab 2: Time Capsule -->
+            <section id="capsule-form" class="glass-panel">
+                <div class="panel-header">
+                    <h2>HẸN GẶP LẠI NĂM ẤY</h2>
+                    <p>Gửi một thông điệp/lá thư đến chính bạn hoặc ai đó trong tương lai. Nó sẽ được khóa lại một cách an toàn.</p>
+                </div>
+                <form id="time-message-form">
+                    <div class="input-group">
+                        <label for="targetYears">MỐC THỜI GIAN MỞ KHÓA *</label>
+                        <select id="targetYears">
+                            <option value="1">1 Năm Sau (Trái Đất)</option>
+                            <option value="2">2 Năm Sau</option>
+                            <option value="3">3 Năm Sau</option>
+                            <option value="5">5 Năm Sau (Nửa thập kỷ)</option>
+                            <option value="10">10 Năm Sau (Một thế hệ)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="message">THÔNG ĐIỆP TƯƠNG LAI</label>
+                        <textarea id="message" rows="5" placeholder="Bạn muốn nhắn nhủ điều gì?"></textarea>
+                    </div>
+                    <div class="input-group file-upload">
+                        <label for="attachment" class="file-label">
+                            <span class="file-icon">📁</span>
+                            <span id="file-name">ĐÍNH KÈM KÝ ỨC (Tùy chọn)</span>
+                        </label>
+                        <input type="file" id="attachment" hidden>
+                    </div>
+                    <button type="submit" class="cyber-btn lock-btn"><span>KHÓA KHÔNG GIAN</span></button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- ThreeJS cho Hiệu Ứng Vũ Trụ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
